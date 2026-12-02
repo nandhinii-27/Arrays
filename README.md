@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
 | [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
+| [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 | [1929-concatenation-of-array](https://github.com/nandhinii-27/Arrays/tree/master/1929-concatenation-of-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
+| [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -49,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
+## Counting
+|  |
+| ------- |
+| [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 <!---LeetCode Topics End-->
