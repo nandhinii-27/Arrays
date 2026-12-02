@@ -6,9 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
 |  |
 | ------- |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
