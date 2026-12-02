@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
+| [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
 | [1929-concatenation-of-array](https://github.com/nandhinii-27/Arrays/tree/master/1929-concatenation-of-array) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
