@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/nandhinii-27/Arrays/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 ## Counting
 |  |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
 ## Heap (Priority Queue)
 |  |
