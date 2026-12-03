@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/nandhinii-27/Arrays/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
 ## Heap (Priority Queue)
 |  |
