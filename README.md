@@ -16,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
 | [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 | [1929-concatenation-of-array](https://github.com/nandhinii-27/Arrays/tree/master/1929-concatenation-of-array) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Sorting
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
 |  |
@@ -34,11 +36,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Simulation
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/nandhinii-27/Arrays/tree/master/1929-concatenation-of-array) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -60,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 <!---LeetCode Topics End-->
