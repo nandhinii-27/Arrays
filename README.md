@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
+| [1470-shuffle-the-array](https://github.com/nandhinii-27/Arrays/tree/master/1470-shuffle-the-array) |
 | [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
 | [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
