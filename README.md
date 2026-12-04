@@ -69,8 +69,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nandhinii-27/Arrays/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/nandhinii-27/Arrays/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
