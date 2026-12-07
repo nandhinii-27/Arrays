@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0413-arithmetic-slices](https://github.com/nandhinii-27/Arrays/tree/master/0413-arithmetic-slices) |
+| [0485-max-consecutive-ones](https://github.com/nandhinii-27/Arrays/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
