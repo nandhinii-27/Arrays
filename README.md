@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
 | [0766-toeplitz-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
+| [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
 | [1470-shuffle-the-array](https://github.com/nandhinii-27/Arrays/tree/master/1470-shuffle-the-array) |
 | [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
@@ -107,8 +109,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1854-maximum-population-year](https://github.com/nandhinii-27/Arrays/tree/master/1854-maximum-population-year) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
