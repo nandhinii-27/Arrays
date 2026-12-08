@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/nandhinii-27/Arrays/tree/master/1470-shuffle-the-array) |
 | [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nandhinii-27/Arrays/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1672-richest-customer-wealth](https://github.com/nandhinii-27/Arrays/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 | [1854-maximum-population-year](https://github.com/nandhinii-27/Arrays/tree/master/1854-maximum-population-year) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nandhinii-27/Arrays/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/nandhinii-27/Arrays/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/nandhinii-27/Arrays/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 ## Matrix
 |  |
