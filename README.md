@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/nandhinii-27/Arrays/tree/master/0867-transpose-matrix) |
 | [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/nandhinii-27/Arrays/tree/master/1089-duplicate-zeros) |
+| [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 | [1470-shuffle-the-array](https://github.com/nandhinii-27/Arrays/tree/master/1470-shuffle-the-array) |
 | [1550-three-consecutive-odds](https://github.com/nandhinii-27/Arrays/tree/master/1550-three-consecutive-odds) |
 | [1572-matrix-diagonal-sum](https://github.com/nandhinii-27/Arrays/tree/master/1572-matrix-diagonal-sum) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/nandhinii-27/Arrays/tree/master/1051-height-checker) |
+| [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nandhinii-27/Arrays/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/nandhinii-27/Arrays/tree/master/2733-neither-minimum-nor-maximum) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/nandhinii-27/Arrays/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/nandhinii-27/Arrays/tree/master/0268-missing-number) |
+| [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nandhinii-27/Arrays/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/nandhinii-27/Arrays/tree/master/1748-sum-of-unique-elements) |
 ## Matrix
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/nandhinii-27/Arrays/tree/master/2500-delete-greatest-value-in-each-row) |
 ## String
 |  |
@@ -110,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
+| [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 ## Counting Sort
 |  |
 | ------- |
