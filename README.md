@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/nandhinii-27/Arrays/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/nandhinii-27/Arrays/tree/master/0027-remove-element) |
+| [0055-jump-game](https://github.com/nandhinii-27/Arrays/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/nandhinii-27/Arrays/tree/master/0073-set-matrix-zeroes) |
 | [0136-single-number](https://github.com/nandhinii-27/Arrays/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nandhinii-27/Arrays/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/nandhinii-27/Arrays/tree/master/0055-jump-game) |
 | [0413-arithmetic-slices](https://github.com/nandhinii-27/Arrays/tree/master/0413-arithmetic-slices) |
 ## Sliding Window
 |  |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/nandhinii-27/Arrays/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/nandhinii-27/Arrays/tree/master/0561-array-partition) |
 | [1338-reduce-array-size-to-the-half](https://github.com/nandhinii-27/Arrays/tree/master/1338-reduce-array-size-to-the-half) |
 ## Counting Sort
