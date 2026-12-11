@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1078-occurrences-after-bigram](https://github.com/nandhinii-27/Arrays/tree/master/1078-occurrences-after-bigram) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nandhinii-27/Arrays/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
